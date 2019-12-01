@@ -1,4 +1,3 @@
-Welcome to the cuddly-robot wiki!
 
 
 ## Data Collection
